@@ -1,10 +1,4 @@
-.DS_Store
-Thumbs.db
 *.bootloader.*
 *.partitions.*
+.DS_Store
 *.h-e
-*.log
-/source/*/.pio
-/source/*/.vscode
-site/
-.vscode/settings.json
